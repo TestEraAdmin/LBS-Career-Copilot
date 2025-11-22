@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+/* Base styles */
+body {
+  @apply bg-gray-900 text-gray-100;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Agent status indicators */
+.status-dot {
+  @apply w-2 h-2 rounded-full;
+}
+
+.status-idle {
+  @apply bg-gray-500;
+}
+
+.status-active {
+  @apply bg-green-500 animate-pulse;
+}
+
+.status-pending {
+  @apply bg-yellow-500;
+}
+
+.status-error {
+  @apply bg-red-500;
+}
+
+/* Card styles */
+.card {
+  @apply bg-gray-800 rounded-lg border border-gray-700 p-4;
+}
+
+.card-hover {
+  @apply hover:border-gray-600 transition-colors cursor-pointer;
+}

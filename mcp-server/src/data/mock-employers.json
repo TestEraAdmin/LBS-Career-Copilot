@@ -1,0 +1,80 @@
+[
+  {
+    "employer_id": "emp-001",
+    "company_name": "McKinsey & Company",
+    "industry": "Management Consulting",
+    "company_size": "large",
+    "headquarters": "New York, NY",
+    "description": "McKinsey & Company is a global management consulting firm that serves leading businesses, governments, non-governmental organizations, and not-for-profits. We help organizations create lasting change and drive growth through strategic insights and innovative solutions.",
+    "website": "https://www.mckinsey.com",
+    "logo_url": "https://www.mckinsey.com/logo.png",
+    "is_actively_hiring": true,
+    "preferred_majors": ["Business", "Economics", "Engineering", "Science"],
+    "recruitment_status": "open"
+  },
+  {
+    "employer_id": "emp-002",
+    "company_name": "Goldman Sachs",
+    "industry": "Investment Banking",
+    "company_size": "large",
+    "headquarters": "New York, NY",
+    "description": "Goldman Sachs is a leading global investment banking, securities and investment management firm. We provide a wide range of financial services to corporations, financial institutions, governments and individuals. Known for excellence in M&A advisory, capital markets, and asset management.",
+    "website": "https://www.goldmansachs.com",
+    "logo_url": "https://www.goldmansachs.com/logo.png",
+    "is_actively_hiring": true,
+    "preferred_majors": ["Business", "Finance", "Economics", "Mathematics"],
+    "recruitment_status": "open"
+  },
+  {
+    "employer_id": "emp-003",
+    "company_name": "Amazon",
+    "industry": "Technology",
+    "company_size": "enterprise",
+    "headquarters": "Seattle, WA",
+    "description": "Amazon is a global technology company focused on e-commerce, cloud computing, digital streaming, and artificial intelligence. We're guided by four principles: customer obsession, passion for invention, commitment to operational excellence, and long-term thinking. Join us to innovate on behalf of customers.",
+    "website": "https://www.amazon.com",
+    "logo_url": "https://www.amazon.com/logo.png",
+    "is_actively_hiring": true,
+    "preferred_majors": ["Computer Science", "Engineering", "Business", "Data Science"],
+    "recruitment_status": "open"
+  },
+  {
+    "employer_id": "emp-004",
+    "company_name": "Google",
+    "industry": "Technology",
+    "company_size": "large",
+    "headquarters": "Mountain View, CA",
+    "description": "Google's mission is to organize the world's information and make it universally accessible and useful. We build products that help billions of people connect, explore, and get things done. From Search to Android, YouTube to Cloud, our products shape how people interact with technology.",
+    "website": "https://www.google.com",
+    "logo_url": "https://www.google.com/logo.png",
+    "is_actively_hiring": true,
+    "preferred_majors": ["Computer Science", "Engineering", "Business", "Design", "Data Science"],
+    "recruitment_status": "open"
+  },
+  {
+    "employer_id": "emp-005",
+    "company_name": "Boston Consulting Group",
+    "industry": "Management Consulting",
+    "company_size": "large",
+    "headquarters": "Boston, MA",
+    "description": "BCG partners with leaders in business and society to tackle their most important challenges. We deliver breakthrough impact through innovative strategies, digital transformation, and implementation excellence. Our diverse teams bring deep industry and functional expertise.",
+    "website": "https://www.bcg.com",
+    "logo_url": "https://www.bcg.com/logo.png",
+    "is_actively_hiring": true,
+    "preferred_majors": ["Business", "Economics", "Engineering", "Science", "Liberal Arts"],
+    "recruitment_status": "open"
+  },
+  {
+    "employer_id": "emp-006",
+    "company_name": "Meta",
+    "industry": "Technology",
+    "company_size": "large",
+    "headquarters": "Menlo Park, CA",
+    "description": "Meta builds technologies that help people connect, find communities, and grow businesses. Our products—Facebook, Instagram, WhatsApp, and Messenger—are used by billions worldwide. We're also investing in the metaverse, AR/VR, and the future of social technology.",
+    "website": "https://www.meta.com",
+    "logo_url": "https://www.meta.com/logo.png",
+    "is_actively_hiring": true,
+    "preferred_majors": ["Computer Science", "Engineering", "Business", "Marketing", "Design"],
+    "recruitment_status": "open"
+  }
+]
